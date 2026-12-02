@@ -11,7 +11,7 @@ export default function ResumeWindow({ onClose }: { onClose: () => void }) {
     >
       <div className="p-4 h-full">
         <iframe
-          src="/Ayser_Ahmed_Bijapur_Resume.pdf"
+          src="/resume.pdf"
           width="100%"
           height="100%"
           title="Resume"
