@@ -50,9 +50,11 @@ const ProfileCard = () => {
         </div>
   
         <p className="text-gray-700 dark:text-gray-200 leading-relaxed">
-         Driven data professional blending software engineering expertise with advanced data orchestration skills.
-          Currently mastering Apache Hive, Airflow, and CI/CD automation to architect impactful and scalable data
-          pipelines.
+         Computer Engineering graduate and Impact Player Award-winning Data Co-Ordinator at Nielsen India with a strong
+         foundation in machine learning, statistical analysis, and data analytics. Proven track record in high-precision data
+         digitization (greater than 99.5% accuracy), operational KPI dashboarding, team onboarding, and AI model evaluation.
+         Technically proficient in Python, SQL, and cloud platforms (AWS, GCP), seeking to apply strong data validation and
+         software engineering skills to scalable ML methodologies.
 
         </p>
 
@@ -70,16 +72,12 @@ const ProfileCard = () => {
             <li>
               <strong>Languages:</strong>
               <ul className="list-none list-inside ml-4">
-                <li>→ C</li>
-                <li>→ C++</li>
                 <li>→ JavaScript</li>
                 <li>→ TypeScript</li>
                 <li>→ Java</li>
                 <li>→ Python</li>
                 <li>→ SQL</li>
                 <li>→ HTML/CSS</li>
-                <li>→ Scala</li>
-                <li>→ Bash/Shell Scripting</li>
               </ul>
             </li>
             <li>
@@ -89,22 +87,17 @@ const ProfileCard = () => {
                 <li>→ Express.js</li>
                 <li>→ React.js</li>
                 <li>→ Next.js</li>
-                <li>→ WebSockets</li>
-                <li>→ TailwindCSS</li>
-                <li>→ Snowflake</li>
-                <li>→ Apache Airflow</li>
-                <li>→ Amazon Redshift</li>
+                <li>→ TensorFlow</li>
                 <li>→ Google BigQuery</li>
-                <li>→ Cassandra</li>
-                <li>→ Redis</li>
+   
+    
               </ul>
             </li>
             <li>
               <strong>Tools:</strong>
               <ul className="list-none list-inside ml-4">
-                <li>→ Git/GitHub</li>
+                <li>→ Git/GitHub (Learning)</li>
                 <li>→ Google Colab</li>
-                <li>→ Docker</li>
                 <li>→ AWS</li>
               </ul>
             </li>
